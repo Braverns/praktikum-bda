@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="1" id="EA547D6E-CE01-61C9-B9B1-5A5A5A8FB7C6" version="3.5">
+<createdBy>VICTUS-GK</createdBy>
+<createdTime>2026-02-27 01:11:07 UTC</createdTime>
+<ownerDesignName>1</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>EA547D6E-CE01-61C9-B9B1-5A5A5A8FB7C6</designId>
+</OSDM_Design>
